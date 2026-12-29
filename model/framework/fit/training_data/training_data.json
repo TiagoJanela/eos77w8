@@ -230,7 +230,7 @@
       "data_license_source": "http://sideeffects.embl.de/",
       "data_license_basis": "database-terms",
       "evidence": "The training rows were rebuilt with the GROVER recipe (scaffold split 80/10/10, seeds 0, 1 and 2): https://github.com/tencent-ailab/grover/blob/afcf06bc30f3af93b8e4a74be7069d88c675b3f4/README.md. The checkpoints save nothing that confirms the splits, so they are inferred: the same recipe fits the six GROVER models that can be tested.",
-      "note": "27 SIDER system-organ-class tasks; source column Neoplasms benign, malignant and unspecified (incl cysts and polyps), malignant and unspecified (incl cysts and polyps)",
+      "note": "27 SIDER system-organ-class tasks; source column Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
       "confidence": "medium"
     },
     {
@@ -370,7 +370,7 @@
       "data_license_source": "http://sideeffects.embl.de/",
       "data_license_basis": "database-terms",
       "evidence": "The training rows were rebuilt with the GROVER recipe (scaffold split 80/10/10, seeds 0, 1 and 2): https://github.com/tencent-ailab/grover/blob/afcf06bc30f3af93b8e4a74be7069d88c675b3f4/README.md. The checkpoints save nothing that confirms the splits, so they are inferred: the same recipe fits the six GROVER models that can be tested.",
-      "note": "27 SIDER system-organ-class tasks; source column Congenital, familial and genetic disorders, familial and genetic disorders",
+      "note": "27 SIDER system-organ-class tasks; source column Congenital, familial and genetic disorders",
       "confidence": "medium"
     },
     {
@@ -410,7 +410,7 @@
       "data_license_source": "http://sideeffects.embl.de/",
       "data_license_basis": "database-terms",
       "evidence": "The training rows were rebuilt with the GROVER recipe (scaffold split 80/10/10, seeds 0, 1 and 2): https://github.com/tencent-ailab/grover/blob/afcf06bc30f3af93b8e4a74be7069d88c675b3f4/README.md. The checkpoints save nothing that confirms the splits, so they are inferred: the same recipe fits the six GROVER models that can be tested.",
-      "note": "27 SIDER system-organ-class tasks; source column Respiratory, thoracic and mediastinal disorders, thoracic and mediastinal disorders",
+      "note": "27 SIDER system-organ-class tasks; source column Respiratory, thoracic and mediastinal disorders",
       "confidence": "medium"
     },
     {
@@ -470,7 +470,7 @@
       "data_license_source": "http://sideeffects.embl.de/",
       "data_license_basis": "database-terms",
       "evidence": "The training rows were rebuilt with the GROVER recipe (scaffold split 80/10/10, seeds 0, 1 and 2): https://github.com/tencent-ailab/grover/blob/afcf06bc30f3af93b8e4a74be7069d88c675b3f4/README.md. The checkpoints save nothing that confirms the splits, so they are inferred: the same recipe fits the six GROVER models that can be tested.",
-      "note": "27 SIDER system-organ-class tasks; source column Pregnancy, puerperium and perinatal conditions, puerperium and perinatal conditions",
+      "note": "27 SIDER system-organ-class tasks; source column Pregnancy, puerperium and perinatal conditions",
       "confidence": "medium"
     },
     {
@@ -550,7 +550,7 @@
       "data_license_source": "http://sideeffects.embl.de/",
       "data_license_basis": "database-terms",
       "evidence": "The training rows were rebuilt with the GROVER recipe (scaffold split 80/10/10, seeds 0, 1 and 2): https://github.com/tencent-ailab/grover/blob/afcf06bc30f3af93b8e4a74be7069d88c675b3f4/README.md. The checkpoints save nothing that confirms the splits, so they are inferred: the same recipe fits the six GROVER models that can be tested.",
-      "note": "27 SIDER system-organ-class tasks; source column Injury, poisoning and procedural complications, poisoning and procedural complications",
+      "note": "27 SIDER system-organ-class tasks; source column Injury, poisoning and procedural complications",
       "confidence": "medium"
     }
   ],
